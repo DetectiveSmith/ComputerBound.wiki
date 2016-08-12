@@ -9,6 +9,7 @@ It should be noted that all threads share the same memory, or _ENV.
 ## Spec Tiers
 
 20UPS -> 40UPs -> 60UPs
+
 1t -> 2t -> 3t -> 4t
 
 EX: 20UPs-1t, 60UPs-4t, 40UPs-2t, etc.
