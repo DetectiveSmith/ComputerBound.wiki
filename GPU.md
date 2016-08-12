@@ -10,8 +10,7 @@ The g channel has the most priority, while the b channel has the least. This was
 You'll never have to worry about the colors per channel unless you want to change it. Using the GPU, you can set the bits per channel. For example, if you have a 4 bit system, by default, the r and b channels will get 1 bit, while the g channel gets 2. Though this can be changed so that, for example, you can have all 4 bits in the r channel, leaving the g and b channels with none. This of course would make it so that there are 16 (2^4) colors, ranging from black to red, creating a sort of "colored" gray scale.
 
 ### GPU Functions
-**Note:** Arrays refer to one-dimensional tables.
-**Note:** Arguments enclosed in "<>" means they are optional.
+**Note:** Arrays refer to one-dimensional tables. Arguments enclosed in "<>" means they are optional.
 
 ## gpu.bind( _number_ port )
 
