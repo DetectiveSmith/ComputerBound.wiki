@@ -11,4 +11,8 @@ Once creating your GPU and popping it into your system, it will automatically be
 ## gpu.setColor( _number_ port )
 ## gpu.bind( _number_ port )
 ## gpu.bind( _number_ port )
+## gpu.bind( _number_ port )
+## gpu.bind( _number_ port )
+## gpu.bind( _number_ port )
+## gpu.bind( _number_ port )
 Returns the top-most (currently visible) texture there is based on the given coordinates.
