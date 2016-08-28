@@ -1,6 +1,6 @@
 ## Introduction to the Node API.
 The Node API is used to interact with objects and peripherals that can be connected to the computer using nodes.
-Computers have input and output nodes alike, but it's treated as one continuous line of ports. For example, ports 0 - 3 can represent input nodes, and ports 4 - 6 can represent output nodes.
+Computers have input and output nodes alike, but it's treated as one continuous line of ports. For example, ports 0 - 3 can represent input nodes, and ports 4 - 6 can represent output nodes. Yet ports 0 - 6 all represent nodes.
 When a peripheral is connected to any port, the computer will automatically register it. If the peripheral is from this mod, then it registers with a specific name, such as "monitor" or "printer." However, if the peripheral is **not** from my mod, but rather, from the game itself (or any other mod that adds in wire-able objects), then the peripheral will be registered as type "primitive." As such, you can only use primitive methods, such as setting output and getting input to interact with said peripheral (which should be fine in most cases).
 
 ## Node API Functions
