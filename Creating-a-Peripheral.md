@@ -12,8 +12,9 @@ The Lua script must contain the following functions, which is how the computer w
 **Returns:** _string_: This function will return the UUID of your peripheral so that it may be used along multiple copies of it.
 
 The following code (or any variation of it) is recommended to be used for the generation of such uuids:
-`function newUUID()`
-`    local uuid = {[9]="-",[14]="-",[19]="-",[24]="-"}`
+```lua
+function newUUID()
+    local uuid = {[9]="-",[14]="-",[19]="-",[24]="-"}
     for i = 1, 36 do
     	uuid[i] = uuid[i] or string.format("%x", math.random(0, 15))
     end
@@ -29,6 +30,7 @@ end
 function peripheralAddress()
     return storage.address
 end
+```
 
 The following functions are optional to have in your peripheral, and they are to be used depending on how you want your peripheral used:
 
