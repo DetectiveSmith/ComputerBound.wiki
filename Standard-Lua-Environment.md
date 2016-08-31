@@ -1,5 +1,3 @@
-# Standard Lua Environment
-
 By default, all computers will already have all standard Lua libraries and functions. Though, some libraries have been modified in order to maintain security, enhanced to allow for more flexible programming, and added to allow for interacting with the outside environment/interacting with internals. This page will list all differences between the standard Lua environment and the standard computer environment.
 
 # Unchanged Libraries and Functions
