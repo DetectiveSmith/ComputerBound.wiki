@@ -3,7 +3,7 @@ This tutorial assumes that you have some knowledge on Lua and how to create/edit
 
 First off, your peripheral must either an input or output node available. Once that's out of the way, you'll have to attach a Lua script to said object, with the update time dependent on what your peripheral does. For example, if your peripheral relies on object hooks such as onInteraction(), or isn't trying to send data to the computer, the update time can most likely be set to zero. However, if your peripheral needs to use the object hook update() in any way to interact with the computer, then it probably should be a nonzero value, with said value being up to you to decide.
 
-The Lua script must contain the following functions, which is how the computer will interact with your peripheral.
+# Required Peripheral Functions
 
 ## peripheralType( )
 **Returns:** _string_: This function will return the type of peripheral your object is.
@@ -32,7 +32,7 @@ function peripheralAddress()
 end
 ```
 
-The following functions are optional to have in your peripheral, and they are to be used depending on how you want your peripheral used:
+# Optional Peripheral Functions
 
 ## peripheralBind( _number_ entityID )
 This function lets you grab the entityID of the computer which is connected to your peripheral. Once storing it in a local somewhere, you can use it to queue events on the computer system that's currently using this peripheral. There are two ways to go about it:
