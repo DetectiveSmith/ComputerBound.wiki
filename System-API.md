@@ -20,3 +20,14 @@ The value given for time is recognized as seconds. When using this function, an 
 ### system.cancelTimer( _number_ timerID )
 
 This cancels a timer, preventing it from queuing an event before it has gone off.
+
+### system.playTone( _number_ frequency, _number_ amplitude, _number_ durationSeconds )
+**Returns:** _boolean_ Success
+
+Plays a tone of the specified frequency. If amplitude or duration are not given, they are assumed to 1.
+The system can only play one tone at a time, making this mostly useful for notifications and debugging.
+
+### system.address( )
+**Returns:** _string_ Address
+
+The address (mostly) follows the format of a [UUID](https://en.wikipedia.org/wiki/Universally_unique_identifier); xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx.
