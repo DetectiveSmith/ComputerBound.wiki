@@ -48,7 +48,7 @@ The entityID is the id that was passed to you via peripheralBind(). Everything a
 If your peripheral is client-side, meaning it needs a way to dynamically show the data received from the computer to the user (such as a monitor), then you'll have to wait until I finish this tutorial to go more in depth about this. =P
 
 ## peripheralDriver()
-This function, if defined, must return a _table_, ideally full of _functions_. You'll use this if you want the computer to have access to a table of methods to interact with your peripheral
+**Returns:** _table_: This function, if defined, will return a _table_, ideally full of _functions_. You'll use this if you want the computer to have access to a table of methods to interact with your peripheral
 
 # Will I ever make peripherals to support other mods?
 Probably not. It would mean having to ensure compatibility with each and every mod that I support whenever a new update for them arrives. Making peripherals was purposefully made rather easy to allow other mod authors who want to create peripherals easily maintain said peripherals with future updates of this mod, as the peripheral system is likely to stay much like it is now, if it were to change at all, that is.
