@@ -45,3 +45,8 @@ If the peripheral at the given input port is of type "primitive," then this func
 If the peripheral at the given port is **not** of type primitive, then this function will call a function directly from said peripheral. If the given functionName exists, then it will return any return values the function may have.
 
 **Note:** If functionName is "getDriver" then it will return a table of functions. This is the preferred method to use if you plan on invoking functions from the peripheral multiple times.
+
+### node.address( _number_ port )
+**Returns:** _string_ Address
+
+Returns the UUID of the peripheral (assuming it isn't a primitive) in the format xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx.
