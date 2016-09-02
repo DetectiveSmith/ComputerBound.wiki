@@ -6,9 +6,9 @@ Have a look around what little is currently here, if you like.
 ## A Quick Explanation of the Pages
 
 The following APIs are available on **all** computers, and are part of their environment by default:
-* Components
-* System
-* Node
+* [Components](https://github.com/DetectiveSmith/ComputerBound/wiki/Components)
+* [System](https://github.com/DetectiveSmith/ComputerBound/wiki/System-API)
+* [Node](https://github.com/DetectiveSmith/ComputerBound/wiki/Node-API)
 
 Of course, it follows that the [standard Lua environment](https://github.com/DetectiveSmith/ComputerBound/wiki/Standard-Lua-Environment) is also on all computers by default. 
 
