@@ -99,7 +99,7 @@ Almost the entire math library has been put in as-is, without any modification. 
 * math.randomseed
 * math.random
  
-# Various functions
+# Modified Functions
 The following functions have been reimplemented to use the io wrapper:
 * loadfile
 * dofile
