@@ -31,3 +31,18 @@ The system can only play one tone at a time, making this mostly useful for notif
 **Returns:** _string_ Address
 
 The address (mostly) follows the format of a [UUID](https://en.wikipedia.org/wiki/Universally_unique_identifier); xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx.
+
+### system.memoryUsage( )
+**Returns:** _number_ MemoryKB
+
+Returns the amount of memory being used by the computer in kilobytes.
+
+### system.freeMemory()
+**Returns:** _number_ MemoryKB
+
+Returns the amount of memory that is available to be used in kilobytes.
+
+### system.totalMemory()
+**Returns:** _number_ MemoryKB
+
+Returns the amount of memory that the computer has in total in kilobytes.
