@@ -3,7 +3,7 @@ Welcome to the ComputerBound wiki!
 Here, you'll find everything you'll need to ComputerBound properly. Eventually, anyway.
 Have a look around what little is currently here, if you like.
 
-## A Quick Explanation of the Pages
+## Default APIs
 
 The following APIs are available on **all** computers, and are part of their environment by default:
 * [Components](https://github.com/DetectiveSmith/ComputerBound/wiki/Components)
@@ -12,7 +12,13 @@ The following APIs are available on **all** computers, and are part of their env
 
 Of course, it follows that the [standard Lua environment](https://github.com/DetectiveSmith/ComputerBound/wiki/Standard-Lua-Environment) is also on all computers by default. 
 
-OS specific APIs can be found on their own pages. They may also change what's available to programmers in their Lua environment.
+## OS-Specific APIs
+
+It is likely that each OS is to be utilized differently, and so each OS will have it's own page which describes what the OS is, how to program in it's environment, and more info relating to itself. Users can of course edit this wiki as to post a page regarding their own OS.
+
+Currently Documented OSes:
+* [StarOS](https://github.com/DetectiveSmith/ComputerBound/wiki/StarOS)
+* StarServer (Coming Soon TM)
 
 ## Extending ComputerBound with other mods
 
