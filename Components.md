@@ -25,6 +25,7 @@ You'll never have to worry about the colors per channel unless you want to chang
 
 ## GPU Functions
 **Note:** Arrays refer to one-dimensional tables. Arguments enclosed in "<>" means they are optional.
+
 **Note:** Functions which take an optional color value will not set the current color to the given one.
 
 ### gpu.bind( _number_ port )
