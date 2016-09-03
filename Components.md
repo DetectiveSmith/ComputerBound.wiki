@@ -25,48 +25,59 @@ You'll never have to worry about the colors per channel unless you want to chang
 
 ## GPU Functions
 **Note:** Arrays refer to one-dimensional tables. Arguments enclosed in "<>" means they are optional.
+**Note:** Functions which take an optional color value will not set the current color to the given one.
 
 ### gpu.bind( _number_ port )
+The GPU will attempt to bind to whatever peripheral the port given is connected to. In this case, only a monitor can really make use of a GPU, so the a port pointing to a monitor should be given.
 
 ### gpu.getSize( )
 **Returns:** _number_ Width, _number_ Height
 
-### gpu.setColor( _number_ r, _number_ g, _number_ b )
+Returns the resolution of the monitor the GPU is bound to.
+
+### gpu.setColor( _number_ color )
+
+Sets the current color to be used by the GPU. It's recommended to have the colors in hex format ('0xFFFFFF') for increased readability.
 
 ### gpu.getColor( )
-**Returns:** _number_ r, _number_ g, _number_ b
+**Returns:** _number_ color
 
-### gpu.clear( <_number_ r, _number_ g, _number_ b> )
+Returns the current color of the GPU. The color by default is '0x000000'.
 
-### gpu.clearLine( _number_ y, <_number_ r, _number_ g, _number_ b> )
+### gpu.clear( <_number_ color> )
 
-### gpu.clearArea( _number_ x, _number_ y, _number_ width, _number_ height, <_number_ r, _number_ g, _number_ b> )
+Clears the entire screen to the current color of the GPU, or to the color given.
 
-### gpu.scroll( _number_ amount, <_number_ r, _number_ g, _number_ b> )
+### gpu.scroll( _number_ amount, <_number_ color> )
+
+Moves the entire contents of the screen vertically by the specified amount, with newly drawn parts of the screen being the current color or the specified color. 
 
 ### gpu.point( _number_ x, _number_ y )
 
-### gpu.line( _number_ x1, _number_ y1, _number_ x2, _number_ y2 )
+Draws a pixel at the given coordinates with the current color.
 
-### gpu.rectangle( _string_ mode, _number_ x, _number_ y, _number_ width, _number_ height )
+### gpu.line( _number_ x1, _number_ y1, _number_ x2, _number_ y2 <, _number_ color> )
 
-### gpu.circle( _string_ mode, _number_ x, _number_ y, _number_ radius, _number_ segments )
+Draws a line from _x1_, _y1_ to _x2_, _y2_. The color of the line is the current color or the given color.
 
-### gpu.blitLine( _table_ array, _number_ x, _number_ y )
+### gpu.rectangle( _string_ mode, _number_ x, _number_ y, _number_ width, _number_ height <, _number_ color> )
 
-### gpu.blitArray( _table_ array, _number_ x, _number_ y, _number_ width, _number_ height )
+Draws a rectangle at the given coordinates of size _width_ and _height_. The color of the rectangle is the current color or the given color.
 
-### gpu.blitTexture( _table_ array, _number_ x, _number_ y, _number_ width, _number_ height )
+### gpu.blitTexture( _table_ texture, _number_ x, _number_ y, _number_ width, _number_ height )
 
-### gpu.shader( _function_ shader )
+Draws a texture at the given coordinates of size _width_ and _height_. The texture must be a one-dimensional table with either number values or anything that does not evaluate to false. When placing any individual pixel, if the texture index of that pixel is a number, it will set the color of the pixel to that color. If it's a non-false value, it will use the current color instead.
 
-### gpu.getMaxChannelBits( )
+### gpu.totalChannelBits( )
 **Returns:** _number_ bits
 
-### gpu.getFreeChannelBits( )
+Returns the number of bits the GPU has for color channel delegation.
+
+### gpu.setChannelBits( _string_ channel, _number_ bits )
+
+Sets the amount of bits the channel _channel_ has. The string _channel_ can only be "r", "g", or "b".
+
+### gpu.getChannelBits( __string_ channel )
 **Returns:** _number_ bits
 
-### gpu.setChannelBits( _number_ channel, _number_ bits )
-
-### gpu.getChannelBits( _number_ channel )
-**Returns:** _number_ bits
+Returns the amount of bits the channel _channel_ has, where _channel_ can only be "r", "g", or "b".
