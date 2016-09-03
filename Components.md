@@ -37,7 +37,7 @@ Returns the resolution of the monitor the GPU is bound to.
 
 ### gpu.setColor( _number_ color )
 
-Sets the current color to be used by the GPU. It's recommended to have the colors in hex format (`0xFFFFFF`) for increased readability.
+Sets the current color to be used by the GPU. It's recommended to have the colors in hex format (`0xRRGGBB`) for increased readability.
 
 ### gpu.getColor( )
 **Returns:** _number_ color
