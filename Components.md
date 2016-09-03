@@ -49,9 +49,13 @@ Returns the current color of the GPU. The color by default is `0x000000`.
 
 Clears the entire screen to the current color of the GPU, or to the color given.
 
-### gpu.scroll( _number_ amount, <_number_ color> )
+### gpu.offset( <_number_ offsetX, _number_ offsetY, _number_ color> )
 
-Moves the entire contents of the screen vertically by the specified amount, with newly drawn parts of the screen being the current color or the specified color. 
+Moves the entire contents of the screen horizontally, vertically, or both by the specified offset, with newly drawn parts of the screen being the current color or the specified color.
+
+**Note:** _offsetX_ and _offsetY_ can only be positive numbers, meaning the screen can only be offset to the right or downwards. 
+
+**Note:** While offsetting the screen vertically will make pixels placed off screen disappear, offsetting horizontally will make the pixels **wrap** around the screen.
 
 ### gpu.point( _number_ x, _number_ y )
 
