@@ -12,11 +12,11 @@ StarOS is a terminal-based OS which provides basic APIs, programs, and utilities
 ## Libraries
 * Event
 * Font
-* Filesystem
+* [Filesystem](https://github.com/DetectiveSmith/ComputerBound/wiki/StarOS#filesystem)
 * Term
-* Colors
-* Json
-* Keys
+* [Colors](https://github.com/DetectiveSmith/ComputerBound/wiki/StarOS#colors)
+* [Json](https://github.com/DetectiveSmith/ComputerBound/wiki/StarOS#json)
+* [Keys](https://github.com/DetectiveSmith/ComputerBound/wiki/StarOS#keys)
 * Shell
 * Soundsystem
 
