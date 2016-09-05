@@ -72,22 +72,22 @@ Returns whether or not the file or folder given is being protected by fs.
 
 ## Colors
 The Colors API is a table full of color names for more convienient and readable color switching. It has 16 names, the names being that of the colors available to the first tier GPU. They are as follows:
-![colors.black](http://dummyimage.com/16x16/000000.png&text=t)
-![colors.camarone](http://dummyimage.com/16x16/005500.png&text=t)
-![colors.jlaurel](http://dummyimage.com/16x16/00AA00.png&text=t)
-![colors.green](http://dummyimage.com/16x16/00FF00.png&text=t)
-![colors.blue](http://dummyimage.com/16x16/0000FF.png&text=t)
-![colors.bribbon](http://dummyimage.com/16x16/0055FF.png&text=t)
-![colors.azurer](http://dummyimage.com/16x16/00AAFF.png&text=t)
-![colors.cyan](http://dummyimage.com/16x16/00FFFF.png&text=t)
-![colors.red](http://dummyimage.com/16x16/FF0000.png&text=t)
-![colors.iorange](http://dummyimage.com/16x16/FF5500.png&text=t)
-![colors.worange](http://dummyimage.com/16x16/FFAA00.png&text=t)
-![colors.yellow](http://dummyimage.com/16x16/FFFF00.png&text=t)
-![colors.magenta](http://dummyimage.com/16x16/FF00FF.png&text=t)
-![colors.pinkf](http://dummyimage.com/16x16/FF55FF.png&text=t)
-![colors.lrose](http://dummyimage.com/16x16/FFAAFF.png&text=t)
-![colors.white](http://dummyimage.com/16x16/FFFFFF.png&text=t)
+colors.black ![](http://dummyimage.com/16x16/000000/000000.png)
+colors.camarone ![](http://dummyimage.com/16x16/005500/005500.png)
+colors.jlaurel ![](http://dummyimage.com/16x16/00AA00.png&text=t)
+colors.green ![](http://dummyimage.com/16x16/00FF00.png&text=t)
+colors.blue ![](http://dummyimage.com/16x16/0000FF.png&text=t)
+colors.bribbon ![](http://dummyimage.com/16x16/0055FF.png&text=t)
+colors.azurer ![](http://dummyimage.com/16x16/00AAFF.png&text=t)
+colors.cyan ![](http://dummyimage.com/16x16/00FFFF.png&text=t)
+colors.red ![](http://dummyimage.com/16x16/FF0000.png&text=t)
+colors.iorange ![](http://dummyimage.com/16x16/FF5500.png&text=t)
+colors.worange ![](http://dummyimage.com/16x16/FFAA00.png&text=t)
+colors.yellow ![](http://dummyimage.com/16x16/FFFF00.png&text=t)
+colors.magenta ![](http://dummyimage.com/16x16/FF00FF.png&text=t)
+colors.pinkf ![](http://dummyimage.com/16x16/FF55FF.png&text=t)
+colors.lrose ![](http://dummyimage.com/16x16/FFAAFF.png&text=t)
+colors.white ![](http://dummyimage.com/16x16/FFFFFF.png&text=t)
 
 ## Json
 The Json API allows for the encoding of tables into JSON formatted strings, and the conversion of said strings back into table format.
