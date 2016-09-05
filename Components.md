@@ -69,7 +69,7 @@ Draws a line from _x1_, _y1_ to _x2_, _y2_. The color of the line is the current
 
 Draws a rectangle at the given coordinates of size _width_ and _height_. The color of the rectangle is the current color or the given color.
 
-### gpu.blitTexture( _table_ texture, _number_ x, _number_ y, _number_ width, _number_ height )
+### gpu.drawTexture( _table_ texture, _number_ x, _number_ y, _number_ width, _number_ height )
 
 Draws a texture at the given coordinates of size _width_ and _height_. The texture must be a one-dimensional table with either number values or anything that does not evaluate to false. When placing any individual pixel, if the texture index of that pixel is a number, it will set the color of the pixel to that color. If it's a non-false value, it will use the current color instead.
 
