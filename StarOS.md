@@ -11,14 +11,15 @@ StarOS is a terminal-based OS which provides basic APIs, programs, and utilities
 
 ## Libraries
 * Event
-* Font
+* [Font](https://github.com/DetectiveSmith/ComputerBound/wiki/StarOS#font)
 * [Filesystem](https://github.com/DetectiveSmith/ComputerBound/wiki/StarOS#filesystem)
-* Term
+* [Term](https://github.com/DetectiveSmith/ComputerBound/wiki/StarOS#term)
 * [Colors](https://github.com/DetectiveSmith/ComputerBound/wiki/StarOS#colors)
 * [Json](https://github.com/DetectiveSmith/ComputerBound/wiki/StarOS#json)
 * [Keys](https://github.com/DetectiveSmith/ComputerBound/wiki/StarOS#keys)
 * Shell
 * Soundsystem
+* [Other](https://github.com/DetectiveSmith/ComputerBound/wiki/StarOS#other)
 
 # Programs
 
@@ -26,6 +27,7 @@ StarOS is a terminal-based OS which provides basic APIs, programs, and utilities
 ## Event
 
 ## Font
+The Font API is a table index by characters usable by keyboards. It contains said data in texture format as to be drawn to the GPU quickly, as well as extra information such as character offset to be used by the Term API. Be aware that it's not like the Keys API, and that while you would do keys.one for the Keys API, you would do font["1"] for the Font API.
 
 ## Filesystem
 The filesystem API, shortened to just "fs", is built ontop of the IO API, providing for protection and automatic folder generation when referring to paths that don't exist. The protection offered by the fs API can easily be bypassed by the IO API, if one ever needs to do so.
@@ -69,6 +71,22 @@ Protects the file or entire folder given from modification.
 Returns whether or not the file or folder given is being protected by fs.
 
 ## Term
+The Term API is used to display text, be it colored or not, on the screen, making it very useful for outputting text that needs to be easily seen.
+
+### term.setCursorPos(_number_ x, _number_ y)
+### term.getCursorPos()
+### term.offsetCursorPos(_number_ offsetX, _number_ offsetY)
+### term.setOrigin(_number_ originX, _number_ originY)
+### term.getOrigin()
+### term.setSize(_number_ width, _number_ height)
+### term.getSize()
+### term.setTextColor(_number_ color)
+### term.setBackColor(_number_ color)
+### term.push( <...> )
+### term.pop()
+### term.scroll(_number_ lines)
+### term.write(_string_ text <, _number_ x, _number_ y>)
+### term.read(<_string_ replaceChar, _table_ history>)
 
 ## Colors
 The Colors API is a table full of color names for more convienient and readable color switching. It has 16 names, the names being that of the colors available to the first tier GPU. They are as follows:
@@ -123,3 +141,50 @@ The Keys API is simply a table to allow for number to key conversion and back. F
 ## Shell
 
 ## Soundsystem
+
+## Other
+The following don't really belong anywhere else but here.
+
+### print( ... )
+Writes the values given to it on screen with a new line for every value given.
+
+### printError(_string_ error)
+Writes the given error string on screen in the color red. Be aware that this does **not** actually exit from your program.
+
+The following functions have been re-implemented in the OS:
+### os.tmpname()
+**Returns: ** _string_ fileName
+
+Returns a temporary file name that can be written to.
+
+### os.getenv(_string_ varname)
+**Returns: ** var
+
+Can be used to get OS environment variables, where _var_ is usually a string or number.
+The following variables are currently gettable/settable:
+* `OS` (Defaults to `"StarOS"`)
+* `Version` (Defaults to `1.0`)
+* `ComputerName` (Defaults to `"Computer"`)
+* `%TMP%` (Defaults to `"C:/tmp"`)
+* `%DATA%` (Defaults to `"C:/data"`)
+* `%STARTUP%` (Defaults to `"C:/startup.lua"`)
+
+### os.setenv(_string_ varname, data)
+Can be used to set OS environment variables, where data is recommended to be a string or number.
+
+### os.execute(_string_ command)
+Uses a separate shell, works as an alias for shell.execute() for said separate shell.
+
+### io.tmpfile()
+**Returns:** _file_ temporaryFile
+
+Returns a file that can be written to.
+
+### io.stdin()
+Currently an alias for term.read()
+
+### io.stdout()
+Currently an alias for term.write()
+
+### io.stderr()
+Currently an alias for printError()
