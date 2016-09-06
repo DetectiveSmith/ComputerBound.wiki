@@ -158,7 +158,7 @@ The following functions have been re-implemented in the OS:
 Returns a temporary file name that can be written to.
 
 ### os.getenv(_string_ varname)
-**Returns: ** var
+**Returns:** var
 
 Can be used to get OS environment variables, where _var_ is usually a string or number.
 The following variables are currently gettable/settable:
